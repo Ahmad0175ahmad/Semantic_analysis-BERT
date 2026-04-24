@@ -1,0 +1,4 @@
+uv add huggingface_hub
+hf auth login
+hf repos create bert-sentiment-imdb --type model
+hf upload itsahmad0175/bert-sentiment-imdb ./app/model .
